@@ -10,8 +10,6 @@ github_repos:
     description: glass initial-condition generator using Sobol sequences and iterative relaxation.
   - repo: migelo/sorting-bench-gpu
     description: GPU sorting benchmarks (OpenMP offload and oneDPL/SYCL) extracted from dHybridR.
-  - repo: migelo/gfortran-o3-fre-inline-miscompile
-    description: case study of a gfortran -O3 FRE/inliner surprise, with a live CI matrix.
   - repo: migelo/sycl-bug
     description: reproducer for sycl::group_broadcast UB with a non-uniform source_id on Intel PVC.
   - repo: migelo/solar-battery-simulator
